@@ -95,3 +95,4 @@ Handoff document: what is done, what was decided, what comes next.
   directory, process group killed at the deadline).
 
 - r4 minor (open): the stop window decides when a try starts, not when its first byte leaves; with a slow server and a failed Movement read the step can leave a few seconds after the window. Re-check the window in beforeSend to make it strict.
+- 2026-12-08 — Logo: permitted; https://www.gira.com/en header logo (/en/en/img/logo.svg, copied as is to assets/logo.svg); https://www.gira.com/en/en/information/legal-notice read: only a general copyright line, no logo clause; holder read there and in the footer: Giersiepen GmbH & Co. KG (Gira).

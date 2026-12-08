@@ -36,3 +36,5 @@ and what comes next.
 
 Apache-2.0 (`LICENSE`). Written from the official documentation "Gira IoT
 REST API v2"; see `THIRD_PARTY_NOTICES.md`.
+
+Gira and its logo are trademarks of Giersiepen GmbH & Co. KG. This integration is unofficial and is not affiliated with, endorsed or sponsored by Giersiepen GmbH & Co. KG.

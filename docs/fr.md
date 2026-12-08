@@ -283,3 +283,5 @@ et le statut le dit.
   (certificat, arrêts), et repart avec ce que contient `/data` une fois lu.
   Saisir l'empreinte du certificat dans la configuration la fait fonctionner
   en attendant.
+
+Gira et son logo sont des marques de Giersiepen GmbH & Co. KG. Cette intégration est non officielle, sans lien avec Giersiepen GmbH & Co. KG ni approuvée par Giersiepen GmbH & Co. KG.

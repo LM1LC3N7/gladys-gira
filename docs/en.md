@@ -257,3 +257,5 @@ the status says so.
   time); meanwhile the integration learns and keeps nothing (certificate,
   stops), and starts again with what `/data` holds once it is read. Typing the
   fingerprint of the certificate in the configuration lets it work meanwhile.
+
+Gira and its logo are trademarks of Giersiepen GmbH & Co. KG. This integration is unofficial and is not affiliated with, endorsed or sponsored by Giersiepen GmbH & Co. KG.
